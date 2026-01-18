@@ -1,0 +1,2 @@
+#ignore STM32CubeIDE metadata folder
+.metadata
